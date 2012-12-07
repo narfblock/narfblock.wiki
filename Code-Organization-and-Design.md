@@ -1,3 +1,11 @@
+### Language
+* C++
+   * Pros: Not Java, OO, Plenty of libraries
+   * Cons: It’s C++, OO
+
+### Version control
+* git
+
 ### Style
 * 1TBS
 * Tabs
