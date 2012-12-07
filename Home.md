@@ -1,1 +1,6 @@
-Welcome to the narfblock wiki!
+Welcome to the Narfblock wiki!
+
+* [[Code Organization and Design]]
+* [[Design Decisions]]
+* [[Ideas]]
+* [[World Generation]]
