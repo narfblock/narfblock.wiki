@@ -8,11 +8,13 @@ _All tentative, of course_
 * 16 bits describing block type
 * Some other bits describing orientation + ???
 * Maybe have the lightmap, depending on how we’re going to do that
+    * Probably lightmap should be stored separately, since it's a cache and can be regenerated from the world data
 
 ### World Size
 * World Height is undecided, though definitely bigger than mc’s 128 from bottom to top.
 * Maximum world Size
     * mc’s positions are stored as a 64 bit float. 4.096*10^5. Allowing for 2 million chunks in every cardinal direction when at spawn.
+        * Not all numbers can be represented on the edges of that range, though, so physics will be wonky on the outer edges - restrict to a more reasonable range?
     * 3 bytes each for x and z. 2 bytes for y.
         * Chunk coords, so number of blocks is actually *16?
         * Have a subchunk coord describing more detailed location
@@ -32,12 +34,16 @@ _All tentative, of course_
 ### Bottom of Map
 * Adminium under 100% lava
     * On top of turtles
+        * On top of turtles
+            * On top of turtles
+                * On top of turtles
+                    * ...
 
 ### Entities
 * Stored within chunk
-    * If chunk becomes too large to fit in current spot
-* Put it in the smallest open space possible
-* Or put it at end if that fails
+* If chunk becomes too large to fit in current spot:
+    * Put it in the smallest open space possible
+    * Or put it at end if that fails
     * Mark old spot as empty (zero it too?)
 * Entity Description:
     * NBT?
