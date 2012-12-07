@@ -4,7 +4,8 @@ _Nothing set in stone_
     * Hot air balloons, larger boats, underwater vehicle (go go challenger deep), scooter, space shuttle
 * Oil
     * Slow moving, flammable, black liquid found in pockets deep underground. Could be refined and used for lanterns, fuel, ??. Collected with buckets.
-Snow at high altitudes	Snow capped peaks on tall mountains
+* Snow at high altitudes
+    * Snow capped peaks on tall mountains
 * Breathing apparatus
     * For diving, high altitudes and perhaps (maybe not) deep spelunking
 * More animals
@@ -22,6 +23,7 @@ Snow at high altitudes	Snow capped peaks on tall mountains
     * Design a map that can be easily shared with other players
 * Hats!
     * You know, like in TF2. Cool but useless.
+    * Goggles (that do nothing)
 * Left-handed player option
     * Not everyone is right-handed. Switches tool-holding hand from right to left
 * Gender equality
