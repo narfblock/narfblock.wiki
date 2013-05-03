@@ -65,6 +65,10 @@ Undecided
 
 ## Plugins
 * ???
+* [LuaJIT](http://luajit.org/luajit.html)?
+    * Small, fast, cross-platform
+    * Already used by many games (WoW, etc)
+    * Will be slower than natively compiled, but probably insignificantly. 
 
 ## Weather
 * ???
