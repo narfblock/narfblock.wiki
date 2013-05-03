@@ -1,7 +1,7 @@
 _Nothing set in stone_
 
 * More vehicles
-    * Hot air balloons, larger boats, underwater vehicle (go go challenger deep), scooter, space shuttle
+    * Hot air balloons, larger boats, underwater vehicle (go go challenger deep), scooter, space shuttle, dirigibles
 * Oil
     * Slow moving, flammable, black liquid found in pockets deep underground. Could be refined and used for lanterns, fuel, ??. Collected with buckets.
 * Snow at high altitudes
@@ -35,3 +35,5 @@ _Nothing set in stone_
     * That come out at night. Wolves, bears, sharks, murderers, politicians, etc.
 * Fishbowl Effect
     * Allows you to see long distances (as if swimming) if looking through glass placed underwater 
+* Insanity spell effect
+    * Various things, such as make other players look like enemies, appear to be surrounded by enemies, appear as though you were teleported elsewhere, etc
