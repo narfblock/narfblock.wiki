@@ -4,3 +4,4 @@ Welcome to the Narfblock wiki!
 * [[Design Decisions]]
 * [[Ideas]]
 * [[World Generation]]
+* [[Network Protocol]]
